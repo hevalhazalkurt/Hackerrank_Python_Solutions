@@ -145,7 +145,8 @@ My HackerRank solutions and challenges
 |--|--|--|--|--|--|--|
 |  |  |  |  |  |  |  |
 | **1** | **Strings** |  |  |  |  |  |
-| 1.1 | [Super Reduced String](solutions/1_1_Super_Reduced_String.md) | Easy | 10 | 1 | `str` | [link](https://www.hackerrank.com/challenges/reduced-string/problem) |
+| 1.1 | [Super Reduced String](solutions/1_1_Super_Reduced_String.md) | Easy | 10 | 1 | `str`, `format` | [link](https://www.hackerrank.com/challenges/reduced-string/problem) |
+| 1.2 | [CamelCase](solutions/1_2_CamelCase.md) | Easy | 15 | 1 | `str`, `array` | [link](https://www.hackerrank.com/challenges/camelcase/problem) |
 
 ----
 
