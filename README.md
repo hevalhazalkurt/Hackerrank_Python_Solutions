@@ -79,6 +79,7 @@ My HackerRank solutions and challenges
 | 3.5. | [**Frequency Queries**](https://github.com/hevalhazalkurt/Hackerrank_Python_Solutions/blob/master/solutions/3_5_Frequency_Queries.md) | Medium | 40 | 2 | `hashmap`, `dict` | [link](https://www.hackerrank.com/challenges/frequency-queries/problem) |
 
 
+
 <br>
 
 ----
@@ -130,6 +131,21 @@ My HackerRank solutions and challenges
 
 
 <br>
+
+---
+
+<br>
+
+## Problem Solving - Algorithms
+
+<br>
+
+
+| No | Question Name | Difficulty | Score | Solution(s) | Subject | HR Link |
+|--|--|--|--|--|--|--|
+|  |  |  |  |  |  |  |
+| **1** | **Strings** |  |  |  |  |  |
+| 1.1 | [Super Reduced String](solutions/1_1_Super_Reduced_String.md) | Easy | 10 | 1 | `str` | [link](https://www.hackerrank.com/challenges/reduced-string/problem) |
 
 ----
 
